@@ -3,7 +3,7 @@
 # TorioGhost Client
 
 A lightweight external ghost client for **Minecraft Bedrock Edition**.
-**Supported versions: v26.30 – v26.65**
+**Supported versions: v26.30 – v26.70**
 
 > **Not a DLL client.** Most Bedrock clients inject a DLL into Minecraft and run inside the game. TorioGhost Client works a different way: it runs as its own program, outside the game, and injects no DLL.
 
