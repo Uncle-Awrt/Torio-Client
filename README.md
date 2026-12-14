@@ -35,19 +35,21 @@ Running an unsupported version? The built-in **Version Switcher** installs a sup
 ## Highlights
 
 - **External, not a DLL client**: unlike most Bedrock clients, it runs outside the game instead of being injected into it.
-- **92 modules** across Visual, Combat, Movement and Utility, each with its own keybind and settings.
+- **97 modules** across Visual, Combat, Movement and Utility, each with its own keybind and settings.
 - **In-game overlay or separate window**: Modern GUI, DropDown ClickGUI and Glass Mode (acrylic blur).
+- **Two ways to draw visuals**: **External** on a window above the game, or **In-game** in the game's own picture.
 - **HUD Editor**: move and resize ArrayList, Watermark, Target HUD, Keystrokes and more on screen.
-- **41 client-side cosmetics** with live preview: capes, wings, hats, pets and effects.
-- **Config profiles**: create, switch, import and reset.
+- **42 client-side cosmetics** with live preview: capes, wings, hats, pets and effects.
+- **Config profiles**: create, switch, import and reset. **Server Profiles** switch to the right one when you join a server.
+- **10 languages**: English, 日本語, 简体中文, 한국어, Русский, Українська, Deutsch, Español, Français and Português (Brasil).
 - **Stream Hide, Process Disguise and Self Destruct** for a clean screen and a clean exit.
 
 ## Modules
 
 | Category | Modules |
 |---|---|
-| **Visual (35)** | ESP (incl. Chams), NameTag, Tracers, Block ESP, Storage ESP, Item ESP, Trajectories, Minimap, Player List, Target HUD, Target Aura, Armor HUD, Keystrokes, Keybind List, ArrayList, Custom Watermark, Notifications, Coordinates, Fullbright, Zoom, FreeLook, Freecam, BehindYou, Mongraal Resolution, ViewModel, TrueSight, Anti Blindness, NoCamReset, Looking Blocks, Ambience, Emote, Name Spoofer, Murder Mystery, Hide & Seek Helper, Duck Overlay |
-| **Combat (22)** | Reach, Hitbox, AutoClicker, Double Clicker, TriggerBot, Aim Assist, Sticky Aim, Silent Aura, BackTrack, Ghost Hand, Auto Critical, Auto Mace, Auto Totem, Refill, Auto Crystal, Anchor Macro, Auto Throw, Auto Bow, Bow Aimbot, Pearl Aimbot, Auto Rod, Friends |
+| **Visual (38)** | ESP (incl. Chams), NameTag, Third Person Nametag, Tracers, Block ESP, Storage ESP, Item ESP, Item Physics, Trajectories, Minimap, Player List, Target HUD, Target Aura, Armor HUD, Pot Counter, Keystrokes, Keybind List, ArrayList, Custom Watermark, Notifications, Coordinates, Fullbright, Zoom, FreeLook, Freecam, BehindYou, Mongraal Resolution, ViewModel, TrueSight, Anti Blindness, NoCamReset, Looking Blocks, Ambience, Emote, Name Spoofer, Murder Mystery, Hide & Seek Helper, Duck Overlay |
+| **Combat (24)** | Reach, Hitbox, AutoClicker, Double Clicker, TriggerBot, Aim Assist, Sticky Aim, Silent Aura, BackTrack, Ghost Hand, Auto Critical, Auto Mace, Auto Totem, Refill, Auto Crystal, Anchor Macro, Auto Throw, Auto Bow, Bow Aimbot, Pearl Aimbot, Auto Rod, No Use Delay, Friends, Teams |
 | **Movement (17)** | Toggle Sprint, Velocity, Jump Reset, Block Reset, W-Tap, Auto Stap, AutoStrafe, Air Acceleration, Timer, Clutch, Icy Bridge, Safe Walk, NoSlowdown, NoJumpDelay, AirJump, Air Stuck, Lag Switch |
 | **Utility (18)** | FakeLag, Blink, Fast Item, Auto Tool, Auto Armor, Auto Fish, Chest Stealer, Inventory Sorter, Ore Miner, Auto 360, Media Overlay, Discord Presence, Toggle Sounds, Device ID Spoofer, ReachDisplay Spoof, Stream Hide, Process Disguise, System Tray |
 
@@ -58,7 +60,7 @@ Client-side only (only you see them), each with a live preview in the Cosmetics 
 | Category | Cosmetics |
 |---|---|
 | **Capes (12)** | Torio Cape, 鳥男 Cape, Aurora Cape, Galaxy Cape, Neon City Cape, Matrix Cape, Koi Pond Cape, Citron Cape, Camo Cape, Boop Duck Cape, Gr3nja Cape, YES SIR DADDY Cape |
-| **Back (6)** | Dragon Wings, Fairy Wings, Mini Angel Wings, Jetpack, Flame Sword, Cat Tail |
+| **Back (7)** | Dragon Wings, Fairy Wings, Mini Angel Wings, Jetpack, Flame Sword, Odachi, Cat Tail |
 | **Hats (11)** | China Hat, Halo, Cat Ears, Fox Mask, VR Goggles, Ushanka, Turkey Hat, Torio Bandana, Rubber Duck, Poop, Gr3nja |
 | **Pets (5)** | Torio Pet, Slime, Pit Bull, Gr3nja Cat, Gr3nja Buddy |
 | **Effects (7)** | Player Trail, Jump Circle, Hit Particles, Magic Circle, Emote Props, Cat Footprints, Duck Footprints |
