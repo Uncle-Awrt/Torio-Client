@@ -11,7 +11,7 @@ A lightweight external ghost client for **Minecraft Bedrock Edition**.
 [![GitHub Stars](https://img.shields.io/github/stars/Uncle-Awrt/Torio-Client?color=pink)](https://github.com/Uncle-Awrt/Torio-Client/stargazers)
 [![Discord](https://img.shields.io/discord/1447408228798304359?logo=discord&label=Discord&color=5865f2)](https://discord.gg/xq8sWQhuXG)
 [![Website](https://img.shields.io/badge/Website-torioghost.net-F25278)](https://torioghost.net)
-[![Download](https://custom-icon-badges.demolab.com/badge/-Download-F25278?logo=download&logoColor=white)](https://github.com/Uncle-Awrt/Torio-Client/releases/latest/download/TorioClient.exe)
+[![Download](https://custom-icon-badges.demolab.com/badge/-Download-F25278?logo=download&logoColor=white)](https://github.com/Uncle-Awrt/Torio-Client/releases)
 
 <p align="center">
   <img width="49%" alt="GUI window over Minecraft, showing Combat modules" src="https://torioghost.net/images/gui_window.webp" />
@@ -22,11 +22,11 @@ A lightweight external ghost client for **Minecraft Bedrock Edition**.
 
 - 🌐 **Website:** https://torioghost.net
 - 💬 **Discord** (announcements, support, feedback): https://discord.gg/xq8sWQhuXG
-- 🔗 **Source (C# / WPF):** https://github.com/kukentyan/torio-master-wpf (not public until a stable release)
+- 🔗 **Source (C++):** not public until a stable release
 
 ## Getting Started
 
-1. Download `TorioClient.exe` from the [latest release](https://github.com/Uncle-Awrt/Torio-Client/releases/latest).
+1. Download `TorioClient.exe` from the newest release on the [Releases page](https://github.com/Uncle-Awrt/Torio-Client/releases).
 2. Start Minecraft Bedrock, then start TorioGhost Client.
 3. The connect screen finds the game and checks its version. Once loaded, open the GUI with your GUI key.
 
@@ -35,11 +35,12 @@ Running an unsupported version? The built-in **Version Switcher** installs a sup
 ## Highlights
 
 - **External, not a DLL client**: unlike most Bedrock clients, it runs outside the game instead of being injected into it.
-- **97 modules** across Visual, Combat, Movement and Utility, each with its own keybind and settings.
+- **103 modules** across Visual, HUD, Combat, Movement and Utility. Almost all can have their own keybind.
 - **In-game overlay or separate window**: Modern GUI, DropDown ClickGUI and Glass Mode (acrylic blur).
 - **Two ways to draw visuals**: **External** on a window above the game, or **In-game** in the game's own picture.
-- **HUD Editor**: move and resize ArrayList, Watermark, Target HUD, Keystrokes and more on screen.
-- **42 client-side cosmetics** with live preview: capes, wings, hats, pets and effects.
+- **HUD Editor**: move and resize Array List, Watermark, Target HUD, Keystrokes and more on screen.
+- **42 client-side cosmetics** with live preview: capes, wings, hats, pets and effects. Make a cape of your own from an image or by drawing it.
+- **Pack Changer**: switch texture packs while you play.
 - **Config profiles**: create, switch, import and reset. **Server Profiles** switch to the right one when you join a server.
 - **10 languages**: English, 日本語, 简体中文, 한국어, Русский, Українська, Deutsch, Español, Français and Português (Brasil).
 - **Stream Hide, Process Disguise and Self Destruct** for a clean screen and a clean exit.
@@ -48,10 +49,11 @@ Running an unsupported version? The built-in **Version Switcher** installs a sup
 
 | Category | Modules |
 |---|---|
-| **Visual (38)** | ESP (incl. Chams), NameTag, Third Person Nametag, Tracers, Block ESP, Storage ESP, Item ESP, Item Physics, Trajectories, Minimap, Player List, Target HUD, Target Aura, Armor HUD, Pot Counter, Keystrokes, Keybind List, ArrayList, Custom Watermark, Notifications, Coordinates, Fullbright, Zoom, FreeLook, Freecam, BehindYou, Mongraal Resolution, ViewModel, TrueSight, Anti Blindness, NoCamReset, Looking Blocks, Ambience, Emote, Name Spoofer, Murder Mystery, Hide & Seek Helper, Duck Overlay |
-| **Combat (24)** | Reach, Hitbox, AutoClicker, Double Clicker, TriggerBot, Aim Assist, Sticky Aim, Silent Aura, BackTrack, Ghost Hand, Auto Critical, Auto Mace, Auto Totem, Refill, Auto Crystal, Anchor Macro, Auto Throw, Auto Bow, Bow Aimbot, Pearl Aimbot, Auto Rod, No Use Delay, Friends, Teams |
-| **Movement (17)** | Toggle Sprint, Velocity, Jump Reset, Block Reset, W-Tap, Auto Stap, AutoStrafe, Air Acceleration, Timer, Clutch, Icy Bridge, Safe Walk, NoSlowdown, NoJumpDelay, AirJump, Air Stuck, Lag Switch |
-| **Utility (18)** | FakeLag, Blink, Fast Item, Auto Tool, Auto Armor, Auto Fish, Chest Stealer, Inventory Sorter, Ore Miner, Auto 360, Media Overlay, Discord Presence, Toggle Sounds, Device ID Spoofer, ReachDisplay Spoof, Stream Hide, Process Disguise, System Tray |
+| **Visual (25)** | ESP, Name Tag, Tracers, Block ESP, Item ESP, Item Physics, Trajectories, Target Aura, Hand Chams, View Model, Crosshair, Fullbright, Motion Blur, Zoom, Free Look, Freecam, Behind You, Mongraal Resolution, No Cam Reset, Anti Effects, Ambience, Emote, Name Spoofer, Murder Mystery, Hide And Seek Helper |
+| **HUD (17)** | Array List, Custom Watermark, Notifications, Info HUD, Target HUD, Armor HUD, Potion HUD, Item Counter, Inventory View, Custom Hotbar, Keystrokes, Keybind List, Player List, Radar, Coordinates, Media Overlay, Duck Overlay |
+| **Combat (25)** | Reach, Hitbox, Auto Clicker, Double Clicker, Trigger Bot, Aim Assist, Sticky Aim, Silent Aura, Back Track, Ghost Hand, Auto Critical, Auto Mace, Spear Macro, Shield Breaker, Auto Totem, Refill, Auto Crystal, Anchor Macro, Auto Throw, Bow Aimbot, Pearl Aimbot, Auto Rod, No Use Delay, Friends, Teams |
+| **Movement (16)** | Toggle Sprint, Velocity, Jump Reset, Auto Block Reset, W-Tap, Auto Stap, Auto Strafe, Air Acceleration, Timer, Clutch, Pearl Clutch, Icy Bridge, Safe Walk, No Slowdown, No Jump Delay, Air Stuck |
+| **Utility (20)** | Pack Changer, Auto Requeue, Fake Lag, Blink, Fast Item, Auto Tool, Auto Armor, Auto MLG, Auto Fish, Chest Stealer, Ore Miner, Bed Breaker, Auto 360, Discord Presence, Toggle Sounds, Device ID Spoofer, Reach Display Spoof, Stream Hide, Process Disguise, System Tray |
 
 ## Cosmetics
 
@@ -59,8 +61,8 @@ Client-side only (only you see them), each with a live preview in the Cosmetics 
 
 | Category | Cosmetics |
 |---|---|
-| **Capes (12)** | Torio Cape, 鳥男 Cape, Aurora Cape, Galaxy Cape, Neon City Cape, Matrix Cape, Koi Pond Cape, Citron Cape, Camo Cape, Boop Duck Cape, Gr3nja Cape, YES SIR DADDY Cape |
-| **Back (7)** | Dragon Wings, Fairy Wings, Mini Angel Wings, Jetpack, Flame Sword, Odachi, Cat Tail |
+| **Capes (13)** | Custom Cape, Torio Cape, 鳥男 Cape, Aurora Cape, Galaxy Cape, Neon City Cape, Matrix Cape, Koi Pond Cape, Citron Cape, Camo Cape, Boop Duck Cape, Gr3nja Cape, YES SIR DADDY Cape |
+| **Back (6)** | Dragon Wings, Fairy Wings, Mini Angel Wings, Jetpack, Flame Sword, Cat Tail |
 | **Hats (11)** | China Hat, Halo, Cat Ears, Fox Mask, VR Goggles, Ushanka, Turkey Hat, Torio Bandana, Rubber Duck, Poop, Gr3nja |
 | **Pets (5)** | Torio Pet, Slime, Pit Bull, Gr3nja Cat, Gr3nja Buddy |
 | **Effects (7)** | Player Trail, Jump Circle, Hit Particles, Magic Circle, Emote Props, Cat Footprints, Duck Footprints |
@@ -105,7 +107,7 @@ See the [changelog](https://github.com/Uncle-Awrt/Torio-Client/releases) for wha
 
 ## History
 
-TorioGhost Client moved from **Python 3.11** to **WPF (C#)** in v1.2.0-beta.1 for better performance and launch speed, and now targets v26+ only.
+TorioGhost Client moved from **Python 3.11** to **WPF (C#)** in v1.2.0-beta.1, and was rewritten in **C++** in v2.5.0-beta.1 for a smaller download and better performance. It targets v26+ only.
 The Python version (up to [v1.1.0-beta.3](https://github.com/Uncle-Awrt/Torio-Client/releases/tag/v1.1.0-beta.3)) is no longer maintained; its source is at https://github.com/kukentyan/torio-master.
 
 <details>
